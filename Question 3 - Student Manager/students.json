@@ -1,0 +1,84 @@
+{
+    "Student Details : ": [
+        {
+            "student_id": 1345,
+            "student_name": "John Curry",
+            "Course1_marks": 8,
+            "Course2_marks": 15,
+            "Course3_marks": 7,
+            "Exam_marks": 45
+        },
+        {
+            "student_id": 2345,
+            "student_name": "Sam Sturtivant",
+            "Course1_marks": 14,
+            "Course2_marks": 15,
+            "Course3_marks": 14,
+            "Exam_marks": 77
+        },
+        {
+            "student_id": 9876,
+            "student_name": "Lee Scott",
+            "Course1_marks": 17,
+            "Course2_marks": 11,
+            "Course3_marks": 16,
+            "Exam_marks": 99
+        },
+        {
+            "student_id": 3724,
+            "student_name": "Matt Thompson",
+            "Course1_marks": 19,
+            "Course2_marks": 11,
+            "Course3_marks": 15,
+            "Exam_marks": 81
+        },
+        {
+            "student_id": 1212,
+            "student_name": "Ron Herrema",
+            "Course1_marks": 14,
+            "Course2_marks": 17,
+            "Course3_marks": 18,
+            "Exam_marks": 66
+        },
+        {
+            "student_id": 8439,
+            "student_name": "Jake Hobbs",
+            "Course1_marks": 10,
+            "Course2_marks": 11,
+            "Course3_marks": 10,
+            "Exam_marks": 43
+        },
+        {
+            "student_id": 2344,
+            "student_name": "Jo Hyde",
+            "Course1_marks": 6,
+            "Course2_marks": 15,
+            "Course3_marks": 10,
+            "Exam_marks": 55
+        },
+        {
+            "student_id": 9384,
+            "student_name": "Gareth Southgate",
+            "Course1_marks": 5,
+            "Course2_marks": 6,
+            "Course3_marks": 8,
+            "Exam_marks": 33
+        },
+        {
+            "student_id": 8327,
+            "student_name": "Alan Shearer",
+            "Course1_marks": 20,
+            "Course2_marks": 20,
+            "Course3_marks": 20,
+            "Exam_marks": 100
+        },
+        {
+            "student_id": 2983,
+            "student_name": "Les Ferdinand",
+            "Course1_marks": 15,
+            "Course2_marks": 17,
+            "Course3_marks": 18,
+            "Exam_marks": 92
+        }
+    ]
+}

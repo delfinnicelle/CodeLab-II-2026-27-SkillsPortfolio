@@ -17,7 +17,7 @@ root.configure(bg="#771040")
 punchline1 = ""
 
 # Opens and reads the provided text file with the jokes and punuchlines
-randomjokes = open("Assessment 1 - Skills Portfolio/A1 - Resources/randomJokes.txt", "r")
+randomjokes = open("Question 2 - Alexa tell me a joke/randomJokes.txt", "r")
 jokes = randomjokes.readlines()
 randomjokes.close()
 

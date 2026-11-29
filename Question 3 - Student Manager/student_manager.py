@@ -1,4 +1,5 @@
 # imports the tkinter and pillow module with tkinter's message box and ttk
+# json is also imported in order to load the student data used in the table
 from tkinter import *
 from tkinter import  messagebox, ttk
 from PIL import ImageTk, Image
@@ -378,7 +379,7 @@ def student_form(existing_student=None):
 
     if existing_student:
         student_id_entry.insert(0, str(existing_student["student_id"]))
-        student_name_entry.insert(0, str(existing_student["student_name"]))
+        student_name_entry.insert(0, existing_student["student_name"])
         course1_entry.insert(0, str(existing_student["Course1_marks"]))
         course2_entry.insert(0, str(existing_student["Course2_marks"]))
         course3_entry.insert(0, str(existing_student["Course3_marks"]))
